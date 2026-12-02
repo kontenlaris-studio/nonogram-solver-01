@@ -1,3 +1,15 @@
+<div align="center">
+
+<img src="assets/logo.png?v=1" width="280" alt="Nonogram Solver logo"/>
+
+**Nonogram solver: DP line solving + placement probing + cell probing.**
+
+![language](https://img.shields.io/badge/language-TypeScript-0A1931?style=for-the-badge&labelColor=FF7A00)
+![license](https://img.shields.io/badge/license-MIT-0A1931?style=for-the-badge&labelColor=FF7A00)
+![by](https://img.shields.io/badge/by-Kontenlaris_Studio-0A1931?style=for-the-badge&labelColor=FF7A00)
+
+</div>
+
 # Nonogram Solver
 
 A single-file Node program (`main.ts`, plain JavaScript syntax) that solves
